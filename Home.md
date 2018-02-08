@@ -18,6 +18,6 @@ Parts list:
 
 MORE INSTRUCTIONS COMING SOON!
 
-
+![](https://github.com/mdegrazia/Simple-Servo-Robot/blob/master/servo-robot_fritzing.png)
 
 
