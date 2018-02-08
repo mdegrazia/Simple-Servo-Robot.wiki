@@ -16,6 +16,8 @@ Parts list:
 * [3 X AAA Battyer JST holder](https://www.adafruit.com/product/727)
 * [Alligator clips to male jumper](https://www.adafruit.com/product/3448)
 
+MORE INSTRUCTIONS COMING SOON!
+
 
 
 
