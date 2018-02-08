@@ -12,7 +12,7 @@ Parts list:
 * [Mini Breadboard (55 tie points)](http://a.co/cLhwLG5 )
 * [1 Ball Bearing, 15.9mm (5/8")](http://a.co/bDQPTsX)
 * 4 O-Rings (I went to Ace Hardware for these)
-* 3-D printed Chassis
+* [3-D printed Chassis](https://www.thingiverse.com/thing:2786173)
 * [3 X AAA Battery JST holder](https://www.adafruit.com/product/727)
 * [Alligator clips to male jumper](https://www.adafruit.com/product/3448)
 
