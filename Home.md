@@ -13,4 +13,8 @@ Parts list:
 * 4 O-Rings (I went to Ace Hardware for these)
 * 3-D printed Chassis
 * [3 X AAA Battyer JST holder](https://www.adafruit.com/product/727)
+* [Alligator clips to male jumper](https://www.adafruit.com/product/3448)
+
+
+
 
